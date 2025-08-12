@@ -1,0 +1,191 @@
+# class Parent:
+#     def __init__(self, name):
+#         self.name = name
+#         print("hello")
+
+# class Child(Parent):
+#     def sound(self):
+#         print("I am", self.name)
+
+# c1 = Child("shrenitha")
+# c1.sound()  # Inheritance example with Parent and Child classes  
+                
+
+# class Bank:
+#     def __init__(self, account_number, balance):
+#         self.account_number = account_number
+#         self._balance = balance  # Use _balance for encapsulation
+#         print("Account created successfully")
+
+#     def get_balance(self): # getter method to access the balance
+#         print(self._balance)
+
+#     def set_balance(self, amount):#setter method to update the balance
+#         self._balance = amount
+#         print("Balance updated to", self._balance)
+
+# kotak = Bank("savings", 1000)
+# kotak.get_balance()
+# kotak.set_balance(2000)
+# kotak.get_balance() # Encapsulation example with Bank class 
+
+#Single level
+
+# class Parent:
+
+#     def __init__(self,name,age):
+#         self.name = name
+#         self.age = age
+    
+#     def greet(self):
+#         print("Hello")
+
+# class Child(Parent):
+
+#     def sound(self):
+#         print(f"I'm {self.name}")
+
+
+# #hierarchical
+
+# class Child2(Parent):
+
+#     def sound(self):
+#         print("hierarchical inheritence")
+    
+#     def car(self):
+#         print("I'm having lambo")
+
+# #Multiple, multi-level
+
+# class Grandchild(Child,Child2):
+
+#     def sound(self):
+#         print(f"I'm {self.name}, implementing multi level inheritence")
+
+# c1 = Grandchild("rahul",1)
+# c1.sound()
+
+# #Encapsulation
+
+# class Bank:
+
+#     def __init__(self,acc,balance):
+#         self.acc = acc
+#         self.__balance = balance
+#         print("account created successfully")
+
+#     def get_balance(self):
+#         print(self.__balance)
+
+#     def set_balance(self,amount):
+#         self.__balance +=amount
+
+# kotak = Bank("saving",1000)
+# kotak.set_balance(2000)
+# kotak.get_balance()
+# #Inheritance and encapsulation example with Bank class    
+# c3 = Child("ram",21)
+# c4 = Child2("hari",20)
+# c3.sound()
+# c4.sound()
+
+# #Method over loading
+
+# def add(a=0,b=0,c=0):
+#     print(a+b+c)
+
+
+# add(1,2)
+# #Abstration
+# from abc import ABC,abstractmethod
+# class Car(ABC):
+#     @abstractmethod
+#     def b(self):
+#         pass
+
+# class BMW(Car):
+
+#     def b(self):
+#         print("breaks applied")
+
+# car1 = BMW()
+# car1.b()
+
+# class Phone:
+#     def __init__(self,brand,model):
+#         self.brand = brand
+#         self.model = model
+#     def mobile(self):
+#         print(f"This is {self.brand} {self.model}")
+# class Vivo(Phone):
+
+#     def call(self):
+#         print(f"Calling from {self.brand} ...")
+# class Iqoo(Phone):
+
+#     def call(self):
+#         print(f"Calling from {self.brand} ...")
+# class Bank:
+#     def __init__(self,name,balance):
+#         self.name = name
+#         self.__balance = balance
+
+#     def get_balance(self):
+#         print(self.__balance)
+    
+#     def set_balance(self,amount):
+#         self.__balance +=amount
+
+# kotak = Bank("Tharun",1000)
+# kotak.get_balance()
+# kotak.set_balance(500)
+# kotak.get_balance()# Custom class example with Bank class
+# from abc import ABC,abstractmethod
+# class Sim(ABC):
+#     def __init__(self,name):
+#         self.name = name
+#     @abstractmethod
+#     def call(self):
+#         pass
+#     def sms(self):
+#         print(f"SMS sent Successfully by {self.name}")# default method in abstract class
+
+# #s1 = Sim("jio")
+# #s1.sms()
+# class NegativeWithdraw(Exception):
+#     pass
+# balance = 1000
+# try:
+#     withdraw = int(input())
+#     if withdraw>balance:
+#         raise NegativeWithdraw("Insufficient funds")
+# except NegativeWithdraw as e:
+#     print("Error",e)# Custom exception handling example with NegativeWithdraw class
+
+# nums = [1,6,4,5,3]
+# target = 11
+# for i in range(len(nums)-1):
+#     for j in range(i+1,len(nums)):
+#         if nums[i]+ nums[j] == target:
+#             print(nums[i],nums[j]) # Pair sum example 
+        
+# nums = [1,6,4,5,3]
+# target = 7
+# unique = set()
+# for i in nums:
+#     required = target - i
+#     if required in unique:
+#         print(i, required)
+#     unique.add(i) # Unique pair sum example with set to avoid duplicates
+
+nums = [1,2,4,5]
+n = len(nums)
+total_sum = 0
+for i in range(1, n+2):
+    total_sum += i
+actual_sum = 0
+for num in nums:
+    actual_sum += num
+missing_number = total_sum - actual_sum
+print("Missing number is:", missing_number)  # Finding the missing number in a sequence
